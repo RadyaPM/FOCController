@@ -1,0 +1,9 @@
+../Core/Src/StructUtils.cpp:10:6:void MotorInit(Motor*, HallSensors*)	16	static
+../Core/Src/StructUtils.cpp:23:6:void InverterInit(Inverter*, tripwm*)	16	static
+../Core/Src/StructUtils.cpp:33:6:void MotorCurrents(Motor*)	16	static
+../Core/Src/StructUtils.cpp:38:6:void truncateint(int*, int, int)	24	static
+../Core/Src/StructUtils.cpp:47:9:Vector2 ClarkeTransform(Vector3)	56	static
+../Core/Src/StructUtils.cpp:54:9:Vector2 ParkTransform(Vector2, float, float)	48	static
+../Core/Src/StructUtils.cpp:61:9:Vector2 InversePark(Vector2, float, float)	48	static
+../Core/Src/StructUtils.cpp:68:7:float mapinttofloat(int, int, int, float, float)	40	static
+../Core/Src/StructUtils.cpp:74:6:void SVPWM(float32_t, float32_t, float, uint16_t, int*, int*, int*, int*)	120	static

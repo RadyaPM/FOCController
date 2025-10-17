@@ -1,0 +1,13 @@
+../Core/Src/HallSensor.cpp:36:10:uint32_t movingavg(uint32_t*, uint32_t*, int, int, uint32_t)	1
+../Core/Src/HallSensor.cpp:42:1:HallSensors::HallSensors(TIM_HandleTypeDef*, bool, long int, long int, GPIO_TypeDef*, uint32_t, GPIO_TypeDef*, uint32_t, GPIO_TypeDef*, uint32_t)	1
+../Core/Src/HallSensor.cpp:57:6:void HallSensors::init()	1
+../Core/Src/HallSensor.cpp:64:6:void HallSensors::deinit()	1
+../Core/Src/HallSensor.cpp:68:7:float HallSensors::RPMCalc()	1
+../Core/Src/HallSensor.cpp:74:7:float HallSensors::speed()	2
+../Core/Src/HallSensor.cpp:86:10:uint32_t HallSensors::internalspd()	2
+../Core/Src/HallSensor.cpp:97:5:int HallSensors::Step()	1
+../Core/Src/HallSensor.cpp:106:6:void HAL_TIM_IC_CaptureCallback(TIM_HandleTypeDef*)	12
+../Core/Src/HallSensor.cpp:158:5:int stepdet(HallSensors*)	10
+../Core/Src/HallSensor.cpp:201:6:void HAL_FMAC_OutputDataReadyCallback(FMAC_HandleTypeDef*)	1
+../Core/Src/HallSensor.cpp:203:1:void __static_initialization_and_destruction_0(int, int)	3
+../Core/Src/HallSensor.cpp:203:1:cpp)	1

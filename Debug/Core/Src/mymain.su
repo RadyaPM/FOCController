@@ -1,0 +1,15 @@
+../Core/Inc/PhaseClasses.h:13:7:constexpr Vector3::Vector3()	16	static
+../Core/Inc/PhaseClasses.h:20:7:constexpr Vector2::Vector2()	16	static
+../Core/Inc/StructUtils.h:25:2:Motor::Motor()	16	static
+../Core/Inc/StructUtils.h:31:2:Inverter::Inverter()	16	static
+../Core/Src/mymain.cpp:108:6:void CordicInit()	4	static
+../Core/Src/mymain.cpp:119:6:void RunCordic(float, float*, float*)	40	static
+../Core/Src/mymain.cpp:135:6:void swap(uint16_t*, uint16_t*)	24	static
+../Core/Src/mymain.cpp:142:7:float ConvCurrent(float, uint16_t, float, int, float)	40	static
+../Core/Src/mymain.cpp:152:6:void InsertionSort(uint16_t*, int)	32	static
+../Core/Src/mymain.cpp:166:5:int mymain()	24	static
+../Core/Src/mymain.cpp:275:6:void HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef*)	16	static
+../Core/Src/mymain.cpp:325:6:void HAL_TIM_OC_DelayElapsedCallback(TIM_HandleTypeDef*)	64	static
+../Core/Src/mymain.cpp:472:6:void SensorlessCommutate(Inverter*)	16	static
+../Core/Src/mymain.cpp:475:1:void __static_initialization_and_destruction_0(int, int)	16	static
+../Core/Src/mymain.cpp:475:1:cpp)	8	static
